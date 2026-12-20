@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "education-learning-analytics"
+version = "1.0.0"
+description = "Learner progress, engagement, assessment, cohort, and risk analytics (Python standard library only)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+education-analytics = "education_analytics.cli:main"
+
+[tool.setuptools]
+packages = ["education_analytics"]
